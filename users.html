@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Users</title>
+    <style>
+      #users-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        flex-direction: column;
+        gap: 10px;
+      }
+      .user-card {
+        border: 5px solid lightgreen;
+        border-radius: 20px;
+        padding: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 style="text-align: center">All Users Information</h1>
+
+    <div id="users-container"></div>
+
+    <!-- js file connected -->
+    <script src="users.js"></script>
+  </body>
+</html>
