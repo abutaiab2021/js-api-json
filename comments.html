@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Comments</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      #comment-container {
+        max-width: 1140px;
+        margin: 0 auto;
+        border: 2px solid lightgreen;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 10px 10px 10px 10px rgb(212, 211, 211);
+        margin-bottom: 10px;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .comment-card {
+        height: 200px;
+        border: 2px solid lightcoral;
+        padding: 20px;
+        border-radius: 20px;
+      }
+      .comment-card p {
+        text-align: justify;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 style="text-align: center">This is our All Comments</h1>
+    <div id="comment-container"></div>
+    <script src="comments.js"></script>
+  </body>
+</html>
