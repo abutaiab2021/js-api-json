@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Posts Api</title>
+    <style>
+      #post-container {
+        max-width: 1100px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        align-items: center;
+        /* row-gap: 20px; */
+        gap: 20px;
+      }
+      .post-card {
+        text-align: center;
+        border: 2px solid #ddd;
+        padding: 10px;
+        border-radius: 10px;
+        box-shadow: 1px 1px 1px 1px gray;
+        height: 200px;
+      }
+      .post-card p {
+        text-align: justify;
+      }
+    </style>
+  </head>
+  <body>
+    <h2 style="text-align: center">All Post Given Here</h2>
+    <div id="post-container"></div>
+    <script src="posts.js"></script>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo Work</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      #todo-container {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 20px;
+        border-radius: 10px;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+      }
+      .todo-card {
+        border: 2px solid gray;
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        gap: 20px;
+        padding: 10px;
+        border-radius: 10px;
+        margin: 10px auto;
+      }
+    </style>
+  </head>
+  <body>
+    <h2 style="text-align: center">This is our To Do Work</h2>
+
+    <!-- {
+    "userId": 7,
+    "id": 125,
+    "title": "aut quasi autem iste tempore illum possimus",
+    "completed": false
+} -->
+    <section id="todo-container"></section>
+    <script src="todo.js"></script>
+  </body>
+</html>
